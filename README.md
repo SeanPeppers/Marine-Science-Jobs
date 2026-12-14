@@ -86,7 +86,7 @@ Code is MIT licensed. Job listings belong to their publishers: `data/jobs.json` 
 | Hedgewitch Horticulture | Ecological Gardener |  | other |  | [Apply](https://www.conservationjobboard.com/job-listing-ecological-gardener-sudbury-massachusetts/6395440878) | 2026-12-07 |
 | Alabama Wildlife Federation | Habitat Learning Lab Specialist for Central Alabama |  | other |  | [Apply](https://www.conservationjobboard.com/job-listing-habitat-learning-lab-specialist-for-central-alabama-tuscaloosa-alabama/4577329606) | 2026-12-07 |
 | Ramboll | Consultant, Biologist | New York, New York, US | environmental consulting | 🎓 | 🔒 | 2026-12-07 |
-| WHOI | Research Specialist (NOSAMS) | Onsite – Woods Hole, MA | oceanography |  | [Apply](https://whoi.wd5.myworkdayjobs.com/WHOI-External/job/Onsite--Woods-Hole-MA/Research-Specialist--NOSAMS-_JR100688) | 2026-12-05 |
+| WHOI | Research Specialist (NOSAMS) | Onsite – Woods Hole, MA | other |  | [Apply](https://whoi.wd5.myworkdayjobs.com/WHOI-External/job/Onsite--Woods-Hole-MA/Research-Specialist--NOSAMS-_JR100688) | 2026-12-05 |
 | Xcellent Technology Solutions | GIS Specialist - Entry Level | Remote - United States | marine data & GIS |  | [Apply](https://himalayas.app/companies/xcellent-technology-solutions/jobs/gis-specialist-entry-level) | 2026-12-05 |
 | TIC Solutions | Remote Sensing Technician | Remote - United States | marine data & GIS | 🎓 | [Apply](https://himalayas.app/companies/tic-solutions/jobs/remote-sensing-technician) | 2026-12-05 |
 | National Audubon Society | Tyndall Shorebird Biologist | Audubon Florida - Remote | marine biology | 🎓 | [Apply](https://audubon.wd503.myworkdayjobs.com/Audubon/job/Audubon-Florida---Remote/Tyndall-Shorebird-Biologist_JR1273) | 2026-12-04 |
@@ -99,17 +99,17 @@ Code is MIT licensed. Job listings belong to their publishers: `data/jobs.json` 
 | National Forest Foundation | Geospatial Analyst | Remote - United States | marine data & GIS | ⏳ | 🔒 | 2026-12-02 |
 | Pheasants Forever, Inc., and Quail Forever | Habitat Specialist |  | other |  | [Apply](https://www.conservationjobboard.com/job-listing-habitat-specialist-stockton-kansas/8124419992) | 2026-12-02 |
 | SOSi | Jr. Geospatial Research Analyst | Remote - United States | marine data & GIS | 🎓 | [Apply](https://himalayas.app/companies/sosi/jobs/jr-geospatial-research-analyst) | 2026-12-01 |
+| SeaWorld Entertainment | LIVE AUDITIONS: 12/10/2026 6:30 PM \| Mardi Gras/Ocean Discovery Days \| DJs \| Seasonal \| SeaWorld San Diego | SeaWorld San Diego | other | ⏳ | [Apply](https://seaworldentertainment.wd1.myworkdayjobs.com/SEA/job/SeaWorld-San-Diego/LIVE-AUDITIONS--12-10-2026-6-30-PM---Mardi-Gras-Ocean-Discovery-Days----DJs---Seasonal---SeaWorld-San-Diego_JR137189-1) | 2026-12-01 |
 | ICF | Environmental Planner | Austin, TX | environmental consulting | 🎓 | [Apply](https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Austin-TX/Environmental-Planner_R2603942) | 2026-12-01 |
 | The Maritime Aquarium | Aquarium Floor Guide | Norwalk, Connecticut | education & aquarium | ⏳ | 🔒 | 2026-12-01 |
 | Pheasants Forever, Inc., and Quail Forever | Farm Bill Wildlife Biologist II |  | marine biology |  | [Apply](https://www.conservationjobboard.com/job-listing-farm-bill-wildlife-biologist-ii-orangeburg--florence-south-carolina/6808646759) | 2026-12-01 |
 | USA The Nature Conservancy | Conservation Officer (Indigenous Landscapes) | Remote - Australia | conservation & policy | ⏳ | [Apply](https://himalayas.app/companies/usa-the-nature-conservancy/jobs/conservation-officer-indigenous-landscapes) | 2026-12-01 |
 | Conservation Corps New Mexico | Wildlife Biology and Management Individual Placement-AmeriCorps |  | conservation & policy |  | [Apply](https://www.conservationjobboard.com/job-listing-wildlife-biology--management-individual-placement-americorps-jet-oklahoma/9580366587) | 2026-12-01 |
-| WHOI | Research Associate II/III | Onsite – Woods Hole, MA | oceanography |  | [Apply](https://whoi.wd5.myworkdayjobs.com/WHOI-External/job/Onsite--Woods-Hole-MA/Research-Associate-II-III_JR100686) | 2026-12-01 |
+| WHOI | Research Associate II/III | Onsite – Woods Hole, MA | other |  | [Apply](https://whoi.wd5.myworkdayjobs.com/WHOI-External/job/Onsite--Woods-Hole-MA/Research-Associate-II-III_JR100686) | 2026-12-01 |
 | Great Basin Institute | Geographic Information System (GIS) Specialist (NPS, Golden Gate National Recreation Area) |  | marine data & GIS |  | 🔒 | 2026-12-01 |
 | The Maritime Aquarium | Aquarium Educator (PT) | Norwalk, Connecticut | education & aquarium | ⏳ | [Apply](https://job-boards.greenhouse.io/themaritimeaquarium/jobs/5475493008) | 2026-12-01 |
 | Mercor | GIS Analyst - Fully Remote \| Upto $50/hr Part-time | Remote - Canada, United States | marine data & GIS |  | [Apply](https://himalayas.app/companies/mercor/jobs/gis-analyst-fully-remote-upto-50-hr-part-time) | 2026-12-01 |
 | Pheasants Forever, Inc., and Quail Forever | Wetland Technician |  | coastal & estuarine ecology |  | [Apply](https://www.conservationjobboard.com/job-listing-wetland-technician-negotiable-within-central-il-illinois/2189063056) | 2026-12-01 |
-| SeaWorld Entertainment | LIVE AUDITIONS: 12/10/2026 6:30 PM \| Mardi Gras/Ocean Discovery Days \| DJs \| Seasonal \| SeaWorld San Diego | SeaWorld San Diego | other | ⏳ | [Apply](https://seaworldentertainment.wd1.myworkdayjobs.com/SEA/job/SeaWorld-San-Diego/LIVE-AUDITIONS--12-10-2026-6-30-PM---Mardi-Gras-Ocean-Discovery-Days----DJs---Seasonal---SeaWorld-San-Diego_JR137189-1) | 2026-11-30 |
 | DataAnnotation | Experimental Biologist | Remote - Australia, Canada, Ireland, United Kingdom, United States | marine data & GIS |  | [Apply](https://himalayas.app/companies/dataannotation/jobs/experimental-biologist) | 2026-11-30 |
 | Rise Data Labs | Environmental AI Training Specialist | Remote - Anywhere | marine data & GIS | 🎓 | [Apply](https://himalayas.app/companies/rise-data-labs/jobs/environmental-ai-training-specialist) | 2026-11-30 |
 | Orano Canada Inc. | technician, environmental | Not Available | other |  | 🔒 | 2026-11-30 |
@@ -123,8 +123,8 @@ Code is MIT licensed. Job listings belong to their publishers: `data/jobs.json` 
 | Lifted (an Upwork Company) | Copy of Geospatial Research & Analysis Experts | Remote - Germany | marine data & GIS |  | [Apply](https://himalayas.app/companies/lifted-an-upwork-company/jobs/copy-of-geospatial-research-analysis-experts) | 2026-11-28 |
 | Lifted (an Upwork Company) | Copy of Geospatial Research & Analysis Experts | Remote - Australia | marine data & GIS |  | [Apply](https://himalayas.app/companies/lifted-an-upwork-company/jobs/copy-of-geospatial-research-analysis-experts-635755702) | 2026-11-28 |
 | Arizona Conservation Corps | AZCC 2027 Spring Tucson Field Crew Member - AmeriCorps |  | conservation & policy |  | [Apply](https://www.conservationjobboard.com/job-listing-azcc-2027-spring-tucson-field-crew-member---americorps-tucson-arizona/9375355010) | 2026-11-27 |
-| Plumas Audubon Society | Wildlife Field Technician |  | environmental consulting |  | [Apply](https://www.conservationjobboard.com/job-listing-wildlife-field-technician-quincy-california/3618861664) | 2026-11-26 |
-| WHOI | Guest Investigator - MC&G |  | oceanography | ⏳ | [Apply](https://whoi.wd5.myworkdayjobs.com/WHOI-External/job/Guest-Investigator---MC-G_JR100030-1) | 2026-11-26 |
+| Plumas Audubon Society | Wildlife Field Technician |  | environmental consulting |  | 🔒 | 2026-11-26 |
+| WHOI | Guest Investigator - MC&G |  | other |  | [Apply](https://whoi.wd5.myworkdayjobs.com/WHOI-External/job/Guest-Investigator---MC-G_JR100030-1) | 2026-11-26 |
 | The Nature Conservancy | Conservation Analyst | Remote, Chile | conservation & policy |  | 🔒 | 2026-11-26 |
 | Connecticut Forest & Park Association | Connecticut Woodlands Conservation Corps Trail Crew Positions |  | conservation & policy |  | 🔒 | 2026-11-25 |
 | Mason-Lake Conservation District | Natural Resources Specialist |  | conservation & policy |  | 🔒 | 2026-11-25 |
@@ -133,7 +133,7 @@ Code is MIT licensed. Job listings belong to their publishers: `data/jobs.json` 
 | Oregon Department of Fish and Wildlife | Deputy Administrator, Marine and Columbia River |  | fisheries |  | 🔒 | 2026-11-25 |
 | Coastal Bend Bays and Estuaries Foundation | Texas Coastal Shorebird Field Technician |  | coastal & estuarine ecology |  | 🔒 | 2026-11-25 |
 | Pheasants Forever, Inc., and Quail Forever | Wildlife Management Specialist |  | other |  | 🔒 | 2026-11-24 |
-| SeaWorld Entertainment | LIVE AUDITIONS: 12/08/2026 6:30 PM \| Mardi Gras/Ocean Discovery Days \| Actors, Musicians, & Costume Characters \| Seasonal \| SeaWorld San Diego | SeaWorld San Diego | other | ⏳ | [Apply](https://seaworldentertainment.wd1.myworkdayjobs.com/SEA/job/SeaWorld-San-Diego/LIVE-AUDITIONS--12-08-2026-6-30-PM---Mardi-Gras-Actors--Musicians----Costume-Characters---Seasonal---SeaWorld-San-Diego_JR137098-1) | 2026-11-24 |
+| SeaWorld Entertainment | LIVE AUDITIONS: 12/08/2026 6:30 PM \| Mardi Gras/Ocean Discovery Days \| Actors, Musicians, & Costume Characters \| Seasonal \| SeaWorld San Diego | SeaWorld San Diego | other | ⏳ | 🔒 | 2026-11-24 |
 | Great Lakes Indian Fish & Wildlife Commission (GLIFWC) | Inland/Great Lakes Fisheries Biologist |  | fisheries |  | 🔒 | 2026-11-24 |
 | Pheasants Forever, Inc., and Quail Forever | Coordinating Wildlife Biologist |  | marine biology |  | 🔒 | 2026-11-24 |
 | Inwater Research Group | Associate Biologist- Nighttime Tagging Program |  | marine biology |  | 🔒 | 2026-11-23 |
@@ -180,12 +180,13 @@ Code is MIT licensed. Job listings belong to their publishers: `data/jobs.json` 
 | World Fuel Services | Maintenance Field Technician | Remote - United States | environmental consulting |  | 🔒 | 2026-11-16 |
 | The Nature Conservancy | Aquatic Restoration and Resiliency Coordinator | Pulaski, New York | coastal & estuarine ecology |  | 🔒 | 2026-11-16 |
 | Fugro | Satellite Positioning Support Specialist - Marine | Houston, Texas | marine data & GIS |  | 🔒 | 2026-11-15 |
-| Verdantas | Environmental Scientist II | Orlando FL | environmental consulting | 🎓 | [Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Orlando-FL/Environmental-Scientist-II_R-101204) | 2026-11-13 |
+| Verdantas | Environmental Scientist II | Orlando FL | environmental consulting | 🎓 | [Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Orlando-FL/Environmental-Scientist-II_R-101204) | 2026-11-14 |
+| National Audubon Society | Conservation Program Technician | Gibbon, NE | conservation & policy | ⏳ | [Apply](https://audubon.wd503.myworkdayjobs.com/Audubon/job/Gibbon-NE/Conservation-Program-Technician_JR1242) | 2026-11-14 |
+| SeaWorld Entertainment | Water Quality Operator |  | education & aquarium |  | [Apply](https://seaworldentertainment.wd1.myworkdayjobs.com/SEA/job/Filtration-Mechanic_JR120419) | 2026-11-14 |
+| Verdantas | Field Technician | United States of America | environmental consulting |  | [Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Easton-MA/Field-Technician_R-101180) | 2026-11-14 |
 | ICF | Field Ecologist or Biologist – Part-time (hourly) | Missouri Field Office (MO66) | marine biology | 🎓 ⏳ | [Apply](https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Missouri-Field-Office-MO66/Field-Ecologist-or-Biologist---Part-time--hourly-_R2603859) | 2026-11-13 |
-| National Audubon Society | Conservation Program Technician | Gibbon, NE | conservation & policy | ⏳ | [Apply](https://audubon.wd503.myworkdayjobs.com/Audubon/job/Gibbon-NE/Conservation-Program-Technician_JR1242) | 2026-11-13 |
-| National Audubon Society | Conservation Leadership Initiative (CLI) Assistant | Audubon Florida - Remote | conservation & policy | ⏳ | [Apply](https://audubon.wd503.myworkdayjobs.com/Audubon/job/Audubon-Florida---Remote/Conservation-Leadership-Initiative--CLI--Assistant_JR1258) | 2026-11-13 |
+| National Audubon Society | Conservation Leadership Initiative (CLI) Assistant | Audubon Florida - Remote | conservation & policy | ⏳ | 🔒 | 2026-11-13 |
 | AECOM | Biologist II | Remote - United States | environmental consulting | 🎓 | 🔒 | 2026-11-13 |
-| Verdantas | Field Technician | United States of America | environmental consulting |  | [Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Easton-MA/Field-Technician_R-101180) | 2026-11-13 |
 | The Nature Conservancy | Conservation Coordinator | Remote, Chile | conservation & policy |  | 🔒 | 2026-11-12 |
 | Colorado Cattlemen's Agricultural Land Trust | Conservation Transactions Coordinator |  | conservation & policy |  | 🔒 | 2026-11-12 |
 | Colorado Parks And Wildlife | LWCF GIS and Compliance Assistant |  | marine data & GIS |  | 🔒 | 2026-11-12 |
@@ -242,8 +243,7 @@ Code is MIT licensed. Job listings belong to their publishers: `data/jobs.json` 
 | ICF | GIS Specialist (Puerto Rico) | San Juan, PR | marine data & GIS | 🎓 | [Apply](https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/San-Juan-PR/GIS-Specialist--Puerto-Rico-_R2603493) | 2026-11-03 |
 | Appalachian Conservation Corps | Spring Conservation Crew Member |  | conservation & policy |  | 🔒 | 2026-11-03 |
 | ERM | Field Biologist (Field Based) | Walnut Creek, California | environmental consulting | ⏳ | 🔒 | 2026-11-03 |
-| SeaWorld Entertainment | Water Quality Operator | Aquatica Orlando | education & aquarium |  | [Apply](https://seaworldentertainment.wd1.myworkdayjobs.com/SEA/job/Aquatica-Orlando/Filtration-Mechanic_JR135892-1) | 2026-11-03 |
-| SeaWorld Entertainment | Water Quality Operator |  | education & aquarium |  | [Apply](https://seaworldentertainment.wd1.myworkdayjobs.com/SEA/job/Filtration-Mechanic_JR120419) | 2026-11-03 |
+| SeaWorld Entertainment | Water Quality Operator | Aquatica Orlando | education & aquarium |  | 🔒 | 2026-11-03 |
 | National Audubon Society | Seasonal Assistant, Conservation | Dayton, OH | conservation & policy | ⏳ | 🔒 | 2026-11-03 |
 | ICF | Wetland Biologist | United States of America | environmental consulting | 🎓 | [Apply](https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Austin-TX/Wetland-Biologist_R2603039) | 2026-11-03 |
 | Texas Parks and Wildlife Department | Natural Resources Specialist I - II - III (Wildlife District 8 Biologist) |  | marine biology |  | 🔒 | 2026-11-02 |
@@ -338,7 +338,6 @@ Code is MIT licensed. Job listings belong to their publishers: `data/jobs.json` 
 | Teton Raptor Center | AmeriCorps Conservation Educator at Teton Raptor Center |  | conservation & policy |  | 🔒 | 2026-10-05 |
 | The Nature Conservancy | SC Coast Burn Crew Member | North Charleston, South Carolina | coastal & estuarine ecology |  | 🔒 | 2026-10-05 |
 | Stantec | On-call Biologist | Remote - United States | environmental consulting |  | 🔒 | 2026-10-03 |
-| The Nature Conservancy | Bird Conservation Assistant, Palmyra Atoll | Palmyra, Hawaii | conservation & policy | ⏳ | 🔒 | 2026-10-02 |
 | William & Mary (VIMS) | Environmental Review & Advisory Specialist | Posting Location - VIMS Gloucester | conservation & policy | 🎓 | 🔒 | 2026-10-02 |
 | County of Sonoma | Water Agency Environmental Specialist |  | other |  | 🔒 | 2026-10-02 |
 | American Farmland Trust | Illinois Agricultural and Conservation Technical Specialist |  | conservation & policy |  | 🔒 | 2026-10-01 |
@@ -358,7 +357,6 @@ Code is MIT licensed. Job listings belong to their publishers: `data/jobs.json` 
 | cFocus Software Incorporated | Jr. Geospatial Analyst - DHS | Remote - United States | marine data & GIS | 🎓 | 🔒 | 2026-09-16 |
 | Nexus Environmental Consultants, Inc. | Seasonal Biologist/Environmental Scientist |  | environmental consulting | ⏳ | 🔒 | 2026-09-14 |
 | Bedrock Ocean | Hydrographer/Geophysicist | Remote | marine data & GIS |  | 🔒 | 2026-09-13 |
-| Sun King | GIS Specialist | Remote - Anywhere | marine data & GIS | 🎓 | 🔒 | 2026-09-06 |
 | AECOM | Authorized Desert Tortoise Biologist - (on-call) | Remote - United States | environmental consulting |  | 🔒 | 2026-08-31 |
 | Oceans Reefs & Aquariums | Hatchery Assistant | Fort Pierce, FL, US | fisheries |  | [Apply](https://jobs.smartrecruiters.com/OceansReefsAquariums/744000024847746) | 2024-11-05 |
 <!-- JOBS:END -->
