@@ -1,6 +1,59 @@
 [
  {
   "closed": false,
+  "company": "Fugro",
+  "description": "Job Description\nFugro USA Marine, Inc., seeks Marine Surveyor (3 openings). Worksite: 135 Worksite: 13501 Katy Freeway, Suite 1050, Houston, TX 77079. Must put job code (REQ # R0032782) on resume.\nDUTIES AND RESPONSIBILITIES\nTo set up, test, calibrate, and operate a variety of survey and positioning",
+  "first_seen": "2026-12-16",
+  "id": "9e9e2b94c3bbc507",
+  "last_seen": "2026-12-16",
+  "location": "Houston, Texas",
+  "posted": "2026-12-16",
+  "remote": false,
+  "source": "workday",
+  "subfield": "environmental consulting",
+  "tags": [
+   "temp"
+  ],
+  "title": "Marine Surveyor",
+  "url": "https://fugro.wd3.myworkdayjobs.com/Careers/job/Houston-Texas/Marine-Surveyor_R0032782"
+ },
+ {
+  "closed": false,
+  "company": "National Audubon Society",
+  "description": "About Audubon \nThe National Audubon Society is a leading nonprofit conservation organization with 120 years of science-based, community-driven impact, dedicated to protecting birds and the places they need, today and tomorrow. Birds are powerful indicators of our planet’s health, acting as sentinels",
+  "first_seen": "2026-12-16",
+  "id": "589468bc326a1c48",
+  "last_seen": "2026-12-16",
+  "location": "Remote (40)",
+  "posted": "2026-12-16",
+  "remote": true,
+  "source": "workday",
+  "subfield": "coastal & estuarine ecology",
+  "tags": [
+   "degree-fit",
+   "temp"
+  ],
+  "title": "Seasonal Coastal Bird Technician",
+  "url": "https://audubon.wd503.myworkdayjobs.com/Audubon/job/Remote-40/Seasonal-Coastal-Bird-Technician_JR1308"
+ },
+ {
+  "closed": false,
+  "company": "Kinloch Farm",
+  "description": "Part Time Ecological Restoration Technician\n$19 - $23 per hour -- Kinloch Farm",
+  "first_seen": "2026-12-16",
+  "id": "c5e54bddcd1352fb",
+  "last_seen": "2026-12-16",
+  "location": "",
+  "posted": "2026-12-15",
+  "remote": false,
+  "source": "conservationjobboard",
+  "subfield": "coastal & estuarine ecology",
+  "tags": [],
+  "title": "Part Time Ecological Restoration Technician",
+  "url": "https://www.conservationjobboard.com/job-listing-part-time-ecological-restoration-technician-the-plains-virginia/4037498764"
+ },
+ {
+  "closed": false,
   "company": "Woolpert",
   "description": "At Woolpert, you’ll do work that matters.\nAs a leading global architecture, engineering, and geospatial firm, we help clients solve complex challenges that shape communities, strengthen critical infrastructure, advance technology, and improve the world around us. Here, you’ll collaborate across disc",
   "first_seen": "2026-12-16",
@@ -17,40 +70,40 @@
  },
  {
   "closed": false,
-  "company": "National Audubon Society",
-  "description": "About Audubon \nThe National Audubon Society is a leading nonprofit conservation organization with more than 120 years of science-based, community-driven impact, dedicated to protecting birds and the places they need, today and tomorrow. Birds are powerful indicators of our planet’s health, acting as",
-  "first_seen": "2026-12-15",
-  "id": "7ac2d2f4143c25c1",
+  "company": "SeaWorld Entertainment",
+  "description": "At SeaWorld, we're passionate about caring for animals. In fact, we've already rescued over 40,000 animals (and counting!). And we can save you from being stuck in just another job. Join us and help bring joy, excitement, and lasting memories to people from around the world. We're seeking enthusiast",
+  "first_seen": "2026-12-16",
+  "id": "5dd07a6fc77b377f",
   "last_seen": "2026-12-16",
-  "location": "Denton, NE",
+  "location": "SeaWorld San Antonio",
   "posted": "2026-12-15",
   "remote": false,
   "source": "workday",
-  "subfield": "marine biology",
+  "subfield": "education & aquarium",
   "tags": [
-   "temp"
+   "degree-fit"
   ],
-  "title": "Seasonal Habitat Technician",
-  "url": "https://audubon.wd503.myworkdayjobs.com/Audubon/job/Denton-NE/Seasonal-Habitat-Technician_JR1309"
+  "title": "Zoological Specialist, Associate (Aquarium) Part-time",
+  "url": "https://seaworldentertainment.wd1.myworkdayjobs.com/SEA/job/SeaWorld-San-Antonio/Zoological-Specialist--Associate--Aquarium--Part-time_JR137339"
  },
  {
   "closed": false,
-  "company": "Verdantas",
-  "description": "Welcome to Verdantas, where innovation meets sustainability, and your career finds purpose!\nAt Verdantas, we’re redefining environmental consulting and sustainable engineering through our use of cutting-edge modeling and digital technology and our genuine commitment to people. Our work spans high-gr",
-  "first_seen": "2026-12-15",
-  "id": "19cd3133b00e2f17",
+  "company": "City of Boulder Open Space and Mountain Parks",
+  "description": "Water Resources Field Technician\n$24.96 - $36.21 per hour -- City of Boulder Open Space and Mountain Parks",
+  "first_seen": "2026-12-16",
+  "id": "1c24be5ed6460e01",
   "last_seen": "2026-12-16",
-  "location": "United States of America",
+  "location": "",
   "posted": "2026-12-15",
   "remote": false,
-  "source": "workday",
+  "source": "conservationjobboard",
   "subfield": "environmental consulting",
   "tags": [],
   "title": "Water Resources Field Technician",
-  "url": "https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Mentor-OH/Water-Resources-Field-Technician_R-101391"
+  "url": "https://www.conservationjobboard.com/job-listing-water-resources-field-technician-boulder-colorado/4193615549"
  },
  {
-  "closed": false,
+  "closed": true,
   "company": "Ramboll",
   "description": "Hybrid-based position at the Arlington, VA office. \nApplicants must be currently authorized to work in the United States on a full-time basis. No sponsorship is available for this position.\nAre you excited about understanding, interpreting, and navigating complex policy issues? Are you motivated by ",
   "first_seen": "2026-12-04",
@@ -64,6 +117,106 @@
   "tags": [],
   "title": "Consultant, Ecological Sciences ",
   "url": "https://jobs.smartrecruiters.com/Ramboll3/744000166937269"
+ },
+ {
+  "closed": false,
+  "company": "Great Basin Institute",
+  "description": "Ecological Monitoring Technician (Las Vegas, NV)\n$20 - $22 per hour -- Great Basin Institute",
+  "first_seen": "2026-12-16",
+  "id": "cd6f05f6ac95a50f",
+  "last_seen": "2026-12-16",
+  "location": "",
+  "posted": "2026-12-14",
+  "remote": false,
+  "source": "conservationjobboard",
+  "subfield": "other",
+  "tags": [],
+  "title": "Ecological Monitoring Technician (Las Vegas, NV)",
+  "url": "https://www.conservationjobboard.com/job-listing-ecological-monitoring-technician-las-vegas-nv-las-vegas-nevada/8318526228"
+ },
+ {
+  "closed": false,
+  "company": "National Audubon Society",
+  "description": "About Audubon \nThe National Audubon Society is a leading nonprofit conservation organization with more than 120 years of science-based, community-driven impact, dedicated to protecting birds and the places they need, today and tomorrow. Birds are powerful indicators of our planet’s health, acting as",
+  "first_seen": "2026-12-15",
+  "id": "7ac2d2f4143c25c1",
+  "last_seen": "2026-12-16",
+  "location": "Denton, NE",
+  "posted": "2026-12-14",
+  "remote": false,
+  "source": "workday",
+  "subfield": "marine biology",
+  "tags": [
+   "temp"
+  ],
+  "title": "Seasonal Habitat Technician",
+  "url": "https://audubon.wd503.myworkdayjobs.com/Audubon/job/Denton-NE/Seasonal-Habitat-Technician_JR1309"
+ },
+ {
+  "closed": false,
+  "company": "Sierra Pacific Industries",
+  "description": "Wildlife Aide - Seasonal\n$23 - $26 per hour -- Sierra Pacific Industries",
+  "first_seen": "2026-12-16",
+  "id": "460d1df70e76c205",
+  "last_seen": "2026-12-16",
+  "location": "",
+  "posted": "2026-12-14",
+  "remote": false,
+  "source": "conservationjobboard",
+  "subfield": "other",
+  "tags": [
+   "temp"
+  ],
+  "title": "Wildlife Aide - Seasonal",
+  "url": "https://www.conservationjobboard.com/job-listing-wildlife-aide---seasonal-anderson-california/6663211324"
+ },
+ {
+  "closed": false,
+  "company": "Foster Creek Conservation District",
+  "description": "Natural Resource Specialist II - Farm Planner\n$27.65 - $30.40 per hour -- Foster Creek Conservation District",
+  "first_seen": "2026-12-16",
+  "id": "23a8953f69f104ab",
+  "last_seen": "2026-12-16",
+  "location": "",
+  "posted": "2026-12-14",
+  "remote": false,
+  "source": "conservationjobboard",
+  "subfield": "aquaculture",
+  "tags": [],
+  "title": "Natural Resource Specialist II - Farm Planner",
+  "url": "https://www.conservationjobboard.com/job-listing-natural-resource-specialist-ii---farm-planner-waterville-washington/8888888194"
+ },
+ {
+  "closed": false,
+  "company": "Verdantas",
+  "description": "Welcome to Verdantas, where innovation meets sustainability, and your career finds purpose!\nAt Verdantas, we’re redefining environmental consulting and sustainable engineering through our use of cutting-edge modeling and digital technology and our genuine commitment to people. Our work spans high-gr",
+  "first_seen": "2026-12-15",
+  "id": "19cd3133b00e2f17",
+  "last_seen": "2026-12-16",
+  "location": "United States of America",
+  "posted": "2026-12-14",
+  "remote": false,
+  "source": "workday",
+  "subfield": "environmental consulting",
+  "tags": [],
+  "title": "Water Resources Field Technician",
+  "url": "https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Mentor-OH/Water-Resources-Field-Technician_R-101391"
+ },
+ {
+  "closed": false,
+  "company": "O'Connor Center for the Rocky Mountain West - University of Montana",
+  "description": "Riparian and Wetland Ecological Monitoring Crew Leads/Botanists/Technicians (Idaho, Montana, or Nevada)\n$19 - $24 per hour -- O'Connor Center for the Rocky Mountain West - University of Montana",
+  "first_seen": "2026-12-16",
+  "id": "07b7b10699e5dfed",
+  "last_seen": "2026-12-16",
+  "location": "",
+  "posted": "2026-12-14",
+  "remote": false,
+  "source": "conservationjobboard",
+  "subfield": "coastal & estuarine ecology",
+  "tags": [],
+  "title": "Riparian and Wetland Ecological Monitoring Crew Leads/Botanists/Technicians (Idaho, Montana, or Nevada)",
+  "url": "https://www.conservationjobboard.com/job-listing-riparian-and-wetland-ecological-monitoring-crew-leadsbotaniststechnicians-idaho-montana-or-nevada-missoula-montana-carson-city-nevada/2130526378"
  },
  {
   "closed": false,
@@ -115,24 +268,6 @@
  },
  {
   "closed": false,
-  "company": "The Nature Conservancy",
-  "description": "YOUR POSITION WITH TNC\nThis full-time temporary position will run from approximately April 5, 2027, to September 30, 2027. Exceptions to these dates will be considered for current students or those with extenuating circumstances.\nThis position will be based in Elkins, WV. Crew members will be requir",
-  "first_seen": "2026-12-11",
-  "id": "ac835d50b12003ca",
-  "last_seen": "2026-12-16",
-  "location": "Elkins, West Virginia",
-  "posted": "2026-12-11",
-  "remote": false,
-  "source": "workday",
-  "subfield": "coastal & estuarine ecology",
-  "tags": [
-   "temp"
-  ],
-  "title": "North Zone Ecological Restoration Crew Member",
-  "url": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Elkins-West-Virginia/North-Zone-Ecological-Restoration-Crew-Member_JR104564-1"
- },
- {
-  "closed": false,
   "company": "Sofar Ocean",
   "description": "Sofar is the leading ocean intelligence platform. We’ve built the world’s largest real-time ocean network, turning billions of measurements into insights trusted by scientists, governments, and shipping fleets. Our technology makes the ocean more predictable and sustainable, helping customers save c",
   "first_seen": "2026-12-11",
@@ -167,24 +302,6 @@
  },
  {
   "closed": false,
-  "company": "The Nature Conservancy",
-  "description": "YOUR POSITION WITH TNC\nThis full-time temporary position will run from approximately April 5, 2027, to September 30, 2027. Exceptions to these dates will be considered for current students or those with extenuating circumstances.\nThis position will be based in Marlinton, WV and will include daily tr",
-  "first_seen": "2026-12-11",
-  "id": "5dab55d6b00a6708",
-  "last_seen": "2026-12-16",
-  "location": "West Virginia Field Off",
-  "posted": "2026-12-11",
-  "remote": false,
-  "source": "workday",
-  "subfield": "coastal & estuarine ecology",
-  "tags": [
-   "temp"
-  ],
-  "title": "South Zone Ecological Restoration Crew Member",
-  "url": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/West-Virginia-Field-Off/South-Zone-Ecological-Restoration-Crew-Member_JR104561"
- },
- {
-  "closed": false,
   "company": "Woolpert",
   "description": "At Woolpert, you’ll do work that matters.\nAs a leading global architecture, engineering, and geospatial firm, we help clients solve complex challenges that shape communities, strengthen critical infrastructure, advance technology, and improve the world around us. Here, you’ll collaborate across disc",
   "first_seen": "2026-12-12",
@@ -198,24 +315,6 @@
   "tags": [],
   "title": "Architectural Designer - Healthcare Specialized",
   "url": "https://job-boards.greenhouse.io/woolpert/jobs/4157792009"
- },
- {
-  "closed": false,
-  "company": "The Nature Conservancy",
-  "description": "YOUR POSITION WITH TNC\nThis full-time temporary position will run from approximately April 5, 2027, to September 30, 2027. Exceptions to these dates will be considered for current students or those with extenuating circumstances.\nThis position will be based in Elkins, WV and will include daily trave",
-  "first_seen": "2026-12-11",
-  "id": "42d8d0d71216e15c",
-  "last_seen": "2026-12-16",
-  "location": "Elkins, West Virginia",
-  "posted": "2026-12-11",
-  "remote": false,
-  "source": "workday",
-  "subfield": "coastal & estuarine ecology",
-  "tags": [
-   "temp"
-  ],
-  "title": "Late Successional Habitat Ecological Restoration Crewmember",
-  "url": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Elkins-West-Virginia/Late-Successional-Habitat-Ecological-Restoration-Crewmember_JR104590"
  },
  {
   "closed": false,
@@ -351,6 +450,24 @@
  },
  {
   "closed": false,
+  "company": "The Nature Conservancy",
+  "description": "YOUR POSITION WITH TNC\nThis full-time temporary position will run from approximately April 5, 2027, to September 30, 2027. Exceptions to these dates will be considered for current students or those with extenuating circumstances.\nThis position will be based in Elkins, WV. Crew members will be requir",
+  "first_seen": "2026-12-11",
+  "id": "ac835d50b12003ca",
+  "last_seen": "2026-12-16",
+  "location": "Elkins, West Virginia",
+  "posted": "2026-12-10",
+  "remote": false,
+  "source": "workday",
+  "subfield": "coastal & estuarine ecology",
+  "tags": [
+   "temp"
+  ],
+  "title": "North Zone Ecological Restoration Crew Member",
+  "url": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Elkins-West-Virginia/North-Zone-Ecological-Restoration-Crew-Member_JR104564-1"
+ },
+ {
+  "closed": false,
   "company": "Great Burn Conservation Alliance",
   "description": "Backcountry RNA Survey and Restoration Crew\n$19.17 per hour -- Great Burn Conservation Alliance",
   "first_seen": "2026-12-12",
@@ -380,22 +497,6 @@
   "tags": [],
   "title": "Backcountry Restoration Crew",
   "url": "https://www.conservationjobboard.com/job-listing-backcountry-restoration-crew-missoula-montana/9321179838"
- },
- {
-  "closed": false,
-  "company": "Verdantas",
-  "description": "Welcome to Verdantas, where innovation meets sustainability, and your career finds purpose!\nAt Verdantas, we’re redefining environmental consulting and sustainable engineering through our use of cutting-edge modeling and digital technology and our genuine commitment to people. Our work spans high-gr",
-  "first_seen": "2026-12-05",
-  "id": "8dabbcbea14025f8",
-  "last_seen": "2026-12-16",
-  "location": "Orlando FL",
-  "posted": "2026-12-10",
-  "remote": false,
-  "source": "workday",
-  "subfield": "environmental consulting",
-  "tags": [],
-  "title": "Environmental Scientist / Geologist I",
-  "url": "https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Orlando-FL/Environmental-Scientist-I_R-101367"
  },
  {
   "closed": false,
@@ -451,6 +552,24 @@
  },
  {
   "closed": false,
+  "company": "The Nature Conservancy",
+  "description": "YOUR POSITION WITH TNC\nThis full-time temporary position will run from approximately April 5, 2027, to September 30, 2027. Exceptions to these dates will be considered for current students or those with extenuating circumstances.\nThis position will be based in Marlinton, WV and will include daily tr",
+  "first_seen": "2026-12-11",
+  "id": "5dab55d6b00a6708",
+  "last_seen": "2026-12-16",
+  "location": "West Virginia Field Off",
+  "posted": "2026-12-10",
+  "remote": false,
+  "source": "workday",
+  "subfield": "coastal & estuarine ecology",
+  "tags": [
+   "temp"
+  ],
+  "title": "South Zone Ecological Restoration Crew Member",
+  "url": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/West-Virginia-Field-Off/South-Zone-Ecological-Restoration-Crew-Member_JR104561"
+ },
+ {
+  "closed": false,
   "company": "Woolpert",
   "description": "At Woolpert, you’ll do work that matters.\nAs a leading global architecture, engineering, and geospatial firm, we help clients solve complex challenges that shape communities, strengthen critical infrastructure, advance technology, and improve the world around us. Here, you’ll collaborate across disc",
   "first_seen": "2026-10-08",
@@ -469,19 +588,21 @@
  },
  {
   "closed": false,
-  "company": "National Audubon Society",
-  "description": "About Audubon\nThe National Audubon Society is a leading nonprofit conservation organization with more than 120 years of science-based, community-driven impact, dedicated to protecting birds and the places they need, today and tomorrow. Birds are powerful indicators of our planet’s health, acting as ",
-  "first_seen": "2026-12-10",
-  "id": "4181b47aad0ad42d",
+  "company": "The Nature Conservancy",
+  "description": "YOUR POSITION WITH TNC\nThis full-time temporary position will run from approximately April 5, 2027, to September 30, 2027. Exceptions to these dates will be considered for current students or those with extenuating circumstances.\nThis position will be based in Elkins, WV and will include daily trave",
+  "first_seen": "2026-12-11",
+  "id": "42d8d0d71216e15c",
   "last_seen": "2026-12-16",
-  "location": "Remote (40)",
+  "location": "Elkins, West Virginia",
   "posted": "2026-12-10",
-  "remote": true,
+  "remote": false,
   "source": "workday",
-  "subfield": "conservation & policy",
-  "tags": [],
-  "title": "Range Ecologist (IA)",
-  "url": "https://audubon.wd503.myworkdayjobs.com/Audubon/job/Remote-40/Range-Ecologist--IA-_JR1301"
+  "subfield": "coastal & estuarine ecology",
+  "tags": [
+   "temp"
+  ],
+  "title": "Late Successional Habitat Ecological Restoration Crewmember",
+  "url": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Elkins-West-Virginia/Late-Successional-Habitat-Ecological-Restoration-Crewmember_JR104590"
  },
  {
   "closed": false,
@@ -587,6 +708,22 @@
  },
  {
   "closed": false,
+  "company": "Verdantas",
+  "description": "Welcome to Verdantas, where innovation meets sustainability, and your career finds purpose!\nAt Verdantas, we’re redefining environmental consulting and sustainable engineering through our use of cutting-edge modeling and digital technology and our genuine commitment to people. Our work spans high-gr",
+  "first_seen": "2026-12-05",
+  "id": "8dabbcbea14025f8",
+  "last_seen": "2026-12-16",
+  "location": "Orlando FL",
+  "posted": "2026-12-09",
+  "remote": false,
+  "source": "workday",
+  "subfield": "environmental consulting",
+  "tags": [],
+  "title": "Environmental Scientist / Geologist I",
+  "url": "https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Orlando-FL/Environmental-Scientist-I_R-101367"
+ },
+ {
+  "closed": false,
   "company": "",
   "description": "$17.05 /hour -- Matson's Laboratory",
   "first_seen": "2026-12-11",
@@ -654,6 +791,22 @@
   ],
   "title": "Seasonal Restoration Crew Member",
   "url": "https://www.conservationjobboard.com/job-listing-seasonal-restoration-crew-member-issaquah-washington/1338202371"
+ },
+ {
+  "closed": false,
+  "company": "National Audubon Society",
+  "description": "About Audubon\nThe National Audubon Society is a leading nonprofit conservation organization with more than 120 years of science-based, community-driven impact, dedicated to protecting birds and the places they need, today and tomorrow. Birds are powerful indicators of our planet’s health, acting as ",
+  "first_seen": "2026-12-10",
+  "id": "4181b47aad0ad42d",
+  "last_seen": "2026-12-16",
+  "location": "Remote (40)",
+  "posted": "2026-12-09",
+  "remote": true,
+  "source": "workday",
+  "subfield": "conservation & policy",
+  "tags": [],
+  "title": "Range Ecologist (IA)",
+  "url": "https://audubon.wd503.myworkdayjobs.com/Audubon/job/Remote-40/Range-Ecologist--IA-_JR1301"
  },
  {
   "closed": true,
@@ -879,22 +1032,6 @@
  },
  {
   "closed": false,
-  "company": "National Audubon Society",
-  "description": "",
-  "first_seen": "2026-11-17",
-  "id": "a4372eac065f17ac",
-  "last_seen": "2026-12-16",
-  "location": "Audubon Florida - Remote",
-  "posted": "2026-12-04",
-  "remote": true,
-  "source": "workday",
-  "subfield": "marine biology",
-  "tags": [],
-  "title": "Tyndall Shorebird Biologist",
-  "url": "https://audubon.wd503.myworkdayjobs.com/Audubon/job/Audubon-Florida---Remote/Tyndall-Shorebird-Biologist_JR1273"
- },
- {
-  "closed": false,
   "company": "Appalachian Conservation Corps and Monocacy National Battlefield",
   "description": "Ecological Conservation and Invasive Plant Management Individual Placement\n$800 per week -- Appalachian Conservation Corps and Monocacy National Battlefield",
   "first_seen": "2026-12-08",
@@ -926,6 +1063,24 @@
   "url": "https://himalayas.app/companies/sme-careers/jobs/biologist"
  },
  {
+  "closed": false,
+  "company": "National Audubon Society",
+  "description": "About Audubon \nThe National Audubon Society is a leading nonprofit conservation organization with more than 120 years of science-based, community-driven impact, dedicated to protecting birds and the places they need, today and tomorrow. Birds are powerful indicators of our planet’s health, acting as",
+  "first_seen": "2026-11-17",
+  "id": "a4372eac065f17ac",
+  "last_seen": "2026-12-16",
+  "location": "Audubon Florida - Remote",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "workday",
+  "subfield": "marine biology",
+  "tags": [
+   "degree-fit"
+  ],
+  "title": "Tyndall Shorebird Biologist",
+  "url": "https://audubon.wd503.myworkdayjobs.com/Audubon/job/Audubon-Florida---Remote/Tyndall-Shorebird-Biologist_JR1273"
+ },
+ {
   "closed": true,
   "company": "Point Blue Conservation Science",
   "description": "Conservation Science Bird Banding Apprenticeships at the Palomarin Field Station\n$19.70 per hour -- Point Blue Conservation Science",
@@ -940,24 +1095,6 @@
   "tags": [],
   "title": "Conservation Science Bird Banding Apprenticeships at the Palomarin Field Station",
   "url": "https://www.conservationjobboard.com/job-listing-conservation-science-bird-banding-apprenticeships-at-the-palomarin-field-station-bolinas-california/6515315133"
- },
- {
-  "closed": false,
-  "company": "The Nature Conservancy",
-  "description": "What We Can Achieve Together\nThe Land Conservation Coordinator develops, manages, and advances conservation programs with emphasis on fire, restoration, and invasive species management for The Nature Conservancy’s (TNC’s) Disney Wilderness Preserve (DWP) in support of TNC’s Center for Conservation I",
-  "first_seen": "2026-12-03",
-  "id": "fba2f41268bea359",
-  "last_seen": "2026-12-16",
-  "location": "Kissimmee, Florida",
-  "posted": "2026-12-02",
-  "remote": false,
-  "source": "workday",
-  "subfield": "conservation & policy",
-  "tags": [
-   "temp"
-  ],
-  "title": "Disney Wilderness Preserve Land Conservation Coordinator",
-  "url": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Kissimmee-Florida/Disney-Wilderness-Preserve-Land-Conservation-Coordinator_JR104492"
  },
  {
   "closed": false,
@@ -1013,6 +1150,24 @@
  },
  {
   "closed": false,
+  "company": "The Nature Conservancy",
+  "description": "What We Can Achieve Together\nThe Land Conservation Coordinator develops, manages, and advances conservation programs with emphasis on fire, restoration, and invasive species management for The Nature Conservancy’s (TNC’s) Disney Wilderness Preserve (DWP) in support of TNC’s Center for Conservation I",
+  "first_seen": "2026-12-03",
+  "id": "fba2f41268bea359",
+  "last_seen": "2026-12-16",
+  "location": "Kissimmee, Florida",
+  "posted": "2026-12-01",
+  "remote": false,
+  "source": "workday",
+  "subfield": "conservation & policy",
+  "tags": [
+   "temp"
+  ],
+  "title": "Disney Wilderness Preserve Land Conservation Coordinator",
+  "url": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Kissimmee-Florida/Disney-Wilderness-Preserve-Land-Conservation-Coordinator_JR104492"
+ },
+ {
+  "closed": false,
   "company": "SOSi",
   "description": "Pay: $49218 - $102223 per year\n**This position is contingent upon contract award**\nSOSi is seeking a Jr. Geospatial Research Analyst to support mission requirements for a structured approach to further develop, integrate, and sustain a scalable, federated data ecosystem that enhances interoperabilit",
   "first_seen": "2026-10-07",
@@ -1030,7 +1185,7 @@
   "url": "https://himalayas.app/companies/sosi/jobs/jr-geospatial-research-analyst"
  },
  {
-  "closed": false,
+  "closed": true,
   "company": "SeaWorld Entertainment",
   "description": "SEASONAL POSITION\nAt SeaWorld, we're passionate about caring for animals. In fact, we've already rescued over 40,000 animals (and counting!). And we can save you from being stuck in just another job. Join us and help bring joy, excitement, and lasting memories to people from around the world. We're ",
   "first_seen": "2026-12-03",
@@ -1101,21 +1256,19 @@
  },
  {
   "closed": false,
-  "company": "USA The Nature Conservancy",
-  "description": "Conservation Officer (Indigenous Landscapes)\nThis is an identified position for Aboriginal and Torres Strait Islander candidates only.Who We Are:\nThe mission of The Nature Conservancy (TNC) is to conserve the lands and waters upon which all life depends. As a science-based organization, we develop i",
-  "first_seen": "2026-11-29",
-  "id": "8d69f186b6a29321",
+  "company": "Conservation Corps MN/IA",
+  "description": "Field Crew Member\n$2,400 per month -- Conservation Corps MN/IA",
+  "first_seen": "2026-10-07",
+  "id": "ab95c209d0c0c285",
   "last_seen": "2026-12-16",
-  "location": "Remote - Australia",
+  "location": "",
   "posted": "2026-12-01",
-  "remote": true,
-  "source": "himalayas",
+  "remote": false,
+  "source": "conservationjobboard",
   "subfield": "conservation & policy",
-  "tags": [
-   "temp"
-  ],
-  "title": "Conservation Officer (Indigenous Landscapes)",
-  "url": "https://himalayas.app/companies/usa-the-nature-conservancy/jobs/conservation-officer-indigenous-landscapes"
+  "tags": [],
+  "title": "Field Crew Member",
+  "url": "https://www.conservationjobboard.com/job-listing-field-crew-member-des-moines-iowa/8744490664"
  },
  {
   "closed": false,
@@ -1230,6 +1383,24 @@
   "tags": [],
   "title": "Experimental Biologist",
   "url": "https://himalayas.app/companies/dataannotation/jobs/experimental-biologist"
+ },
+ {
+  "closed": false,
+  "company": "USA The Nature Conservancy",
+  "description": "Conservation Officer (Indigenous Landscapes)\nThis is an identified position for Aboriginal and Torres Strait Islander candidates only.Who We Are:\nThe mission of The Nature Conservancy (TNC) is to conserve the lands and waters upon which all life depends. As a science-based organization, we develop i",
+  "first_seen": "2026-11-29",
+  "id": "8d69f186b6a29321",
+  "last_seen": "2026-12-16",
+  "location": "Remote - Australia",
+  "posted": "2026-11-30",
+  "remote": true,
+  "source": "himalayas",
+  "subfield": "conservation & policy",
+  "tags": [
+   "temp"
+  ],
+  "title": "Conservation Officer (Indigenous Landscapes)",
+  "url": "https://himalayas.app/companies/usa-the-nature-conservancy/jobs/conservation-officer-indigenous-landscapes"
  },
  {
   "closed": false,
@@ -1901,24 +2072,6 @@
  },
  {
   "closed": false,
-  "company": "William & Mary (VIMS)",
-  "description": "Job Requisition:JR102228 Research Scientist, Blue Crab Surveys and Ecology (Open)\nJob Posting Title:Research Scientist, Blue Crab Surveys and Ecology\nDepartment:CC00497 VIMS1 | RADV | Natural Resources\nJob Family:Staff - Scientist\nWorker Sub-Type:Fixed Term (requires end date - benefited) (Fixed Ter",
-  "first_seen": "2026-11-20",
-  "id": "c2acbb6b2ac87bb5",
-  "last_seen": "2026-12-16",
-  "location": "Posting Location - VIMS Gloucester",
-  "posted": "2026-11-19",
-  "remote": true,
-  "source": "workday",
-  "subfield": "environmental consulting",
-  "tags": [
-   "temp"
-  ],
-  "title": "Research Scientist, Blue Crab Surveys and Ecology",
-  "url": "https://williammary.wd12.myworkdayjobs.com/WM/job/Posting-Location---VIMS-Gloucester/Research-Scientist--Blue-Crab-Surveys-and-Ecology_JR102228"
- },
- {
-  "closed": false,
   "company": "Propeller",
   "description": "About\nPropeller is on a mission to take the guesswork out of moving dirt - reducing wasted fuel, time, and money. We do this through the power of maps. \nOur customers use Propeller’s integrated hardware and software products to capture accurate 3D versions of their worksites. With over 50,000 worksi",
   "first_seen": "2026-11-12",
@@ -2019,7 +2172,7 @@
   "url": "https://himalayas.app/companies/prosidian-consulting-llc/jobs/gis-specialist-technician-levels-1-and-2"
  },
  {
-  "closed": false,
+  "closed": true,
   "company": "Mensch und Maschine",
   "description": "wer sind wir\nHallo! Wir sind Mensch und Maschine! Als Autodesk Platinum Partner und führendes Systemhaus in Europa vertreiben und entwickeln wir seit 40 Jahren individuelle und innovative Softwarelösungen für CAD, CAM, BIM, GIS und PDM. Wir sind ein hochspezialisiertes Team von mehr als 1.000 Techni",
   "first_seen": "2026-11-27",
@@ -2173,21 +2326,21 @@
  },
  {
   "closed": false,
-  "company": "The Nature Conservancy",
-  "description": "What We Can Achieve Together:\nWe are hiring two (2), full-time (40 hrs/week) Habitat Technicians to work out of our Prairie Coteau office in Clear Lake, South Dakota. These are seasonal positions with an anticipated start date of May 10, 2027, and end date of August 27, 2027. As our Habitat Technici",
-  "first_seen": "2026-11-17",
-  "id": "a44bce78cd3b284b",
+  "company": "William & Mary (VIMS)",
+  "description": "Job Requisition:JR102228 Research Scientist, Blue Crab Surveys and Ecology (Open)\nJob Posting Title:Research Scientist, Blue Crab Surveys and Ecology\nDepartment:CC00497 VIMS1 | RADV | Natural Resources\nJob Family:Staff - Scientist\nWorker Sub-Type:Fixed Term (requires end date - benefited) (Fixed Ter",
+  "first_seen": "2026-11-20",
+  "id": "c2acbb6b2ac87bb5",
   "last_seen": "2026-12-16",
-  "location": "Clear Lake, South Dakota",
+  "location": "Posting Location - VIMS Gloucester",
   "posted": "2026-11-18",
-  "remote": false,
+  "remote": true,
   "source": "workday",
-  "subfield": "marine biology",
+  "subfield": "environmental consulting",
   "tags": [
    "temp"
   ],
-  "title": "Habitat Technician, Prairie Coteau",
-  "url": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Clear-Lake-South-Dakota/Habitat-Technician--Prairie-Coteau_JR104394"
+  "title": "Research Scientist, Blue Crab Surveys and Ecology",
+  "url": "https://williammary.wd12.myworkdayjobs.com/WM/job/Posting-Location---VIMS-Gloucester/Research-Scientist--Blue-Crab-Surveys-and-Ecology_JR102228"
  },
  {
   "closed": false,
@@ -2254,20 +2407,22 @@
   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8354045"
  },
  {
-  "closed": true,
-  "company": "Conservation Corps MN/IA",
-  "description": "Field Crew Member\n$2,400 per month -- Conservation Corps MN/IA",
-  "first_seen": "2026-10-07",
-  "id": "4e343f0a3dc07eb0",
-  "last_seen": "2026-12-11",
-  "location": "",
+  "closed": false,
+  "company": "The Nature Conservancy",
+  "description": "What We Can Achieve Together:\nWe are hiring two (2), full-time (40 hrs/week) Habitat Technicians to work out of our Prairie Coteau office in Clear Lake, South Dakota. These are seasonal positions with an anticipated start date of May 10, 2027, and end date of August 27, 2027. As our Habitat Technici",
+  "first_seen": "2026-11-17",
+  "id": "a44bce78cd3b284b",
+  "last_seen": "2026-12-16",
+  "location": "Clear Lake, South Dakota",
   "posted": "2026-11-17",
   "remote": false,
-  "source": "conservationjobboard",
-  "subfield": "conservation & policy",
-  "tags": [],
-  "title": "Field Crew Member",
-  "url": "https://www.conservationjobboard.com/job-listing-crew-member-various-minnesota/8884919346"
+  "source": "workday",
+  "subfield": "marine biology",
+  "tags": [
+   "temp"
+  ],
+  "title": "Habitat Technician, Prairie Coteau",
+  "url": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Clear-Lake-South-Dakota/Habitat-Technician--Prairie-Coteau_JR104394"
  },
  {
   "closed": true,
@@ -2356,6 +2511,22 @@
   "url": "https://audubon.wd503.myworkdayjobs.com/Audubon/job/Gibbon-NE/Conservation-Program-Technician_JR1242"
  },
  {
+  "closed": false,
+  "company": "SeaWorld Entertainment",
+  "description": "Ready to dive into an exciting, one-of-a-kind opportunity? When it comes to your work, do you want to do more than just get your feet wet? At our water park, you'll play a key role in helping us deliver a memorable and positive experience for our guests. If you're passionate, positive and hard-worki",
+  "first_seen": "2026-10-19",
+  "id": "7665f3088bfa4f8a",
+  "last_seen": "2026-12-16",
+  "location": "",
+  "posted": "2026-11-16",
+  "remote": false,
+  "source": "workday",
+  "subfield": "education & aquarium",
+  "tags": [],
+  "title": "Water Quality Operator",
+  "url": "https://seaworldentertainment.wd1.myworkdayjobs.com/SEA/job/Filtration-Mechanic_JR120419"
+ },
+ {
   "closed": true,
   "company": "World Fuel Services",
   "description": "At World Fuel, our employees are the key to our global success. We are industry leaders due to the innumerable talents of our approximately 5000 strong professional team. Our people thrive in an entrepreneurial and culturally-diverse environment, where innovative thinking, collaboration and efficien",
@@ -2418,22 +2589,6 @@
   "tags": [],
   "title": "Satellite Positioning Support Specialist - Marine",
   "url": "https://fugro.wd3.myworkdayjobs.com/Careers/job/Houston-Texas/Satellite-Positioning-Support-Specialist---Marine_R0031921"
- },
- {
-  "closed": false,
-  "company": "SeaWorld Entertainment",
-  "description": "Ready to dive into an exciting, one-of-a-kind opportunity? When it comes to your work, do you want to do more than just get your feet wet? At our water park, you'll play a key role in helping us deliver a memorable and positive experience for our guests. If you're passionate, positive and hard-worki",
-  "first_seen": "2026-10-19",
-  "id": "7665f3088bfa4f8a",
-  "last_seen": "2026-12-14",
-  "location": "",
-  "posted": "2026-11-14",
-  "remote": false,
-  "source": "workday",
-  "subfield": "education & aquarium",
-  "tags": [],
-  "title": "Water Quality Operator",
-  "url": "https://seaworldentertainment.wd1.myworkdayjobs.com/SEA/job/Filtration-Mechanic_JR120419"
  },
  {
   "closed": false,
