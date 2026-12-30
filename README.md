@@ -45,8 +45,13 @@ Code is MIT licensed. Job listings belong to their publishers: `data/jobs.json` 
 <!-- JOBS:START -->
 | Company | Role | Location | Subfield | Tags | Apply | Posted |
 |---|---|---|---|---|---|---|
+| Orrön Energieprojekte GmbH | Mitarbeiter:in GIS in Teilzeit (30 Std./Woche) | Remote - Germany | marine data & GIS |  | [Apply](https://himalayas.app/companies/orron-energieprojekte-gmbh/jobs/mitarbeiter-in-gis-in-teilzeit-30-std-woche) | 2026-12-30 |
+| Fugro | Marine Surveyor | Houston, Texas | environmental consulting | ⏳ | [Apply](https://fugro.wd3.myworkdayjobs.com/Careers/job/Houston-Texas/Marine-Surveyor_R0032782) | 2026-12-30 |
 | The Nature Conservancy | Adirondack Terrestrial Invasive Species Seasonal Assistant | Keene Valley, New York | marine biology | ⏳ | [Apply](https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Keene-Valley-New-York/Adirondack-Terrestrial-Invasive-Species-Seasonal-Assistant_JR104632) | 2026-12-29 |
-| Fugro | Marine Surveyor | Houston, Texas | environmental consulting | ⏳ | [Apply](https://fugro.wd3.myworkdayjobs.com/Careers/job/Houston-Texas/Marine-Surveyor_R0032782) | 2026-12-29 |
+| ICF | Environmental Planner | Los Angeles, CA | environmental consulting | 🎓 | [Apply](https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Los-Angeles-CA/Environmental-Planner_R2604165) | 2026-12-29 |
+| Lake Superior National Estuarine Research Reserve (UW-Madison Extension) | Lake Superior Reserve Stewardship Coordinator |  | coastal & estuarine ecology |  | [Apply](https://www.conservationjobboard.com/job-listing-lake-superior-reserve-stewardship-coordinator-superior-wisconsin/3252061606) | 2026-12-28 |
+| Northwest Indian Fisheries Commission | Coastal Finfish Specialist |  | coastal & estuarine ecology |  | [Apply](https://www.conservationjobboard.com/job-listing-coastal-finfish-specialist-forks-washington/6477263998) | 2026-12-28 |
+| ICF | Wildlife Biologist (Entry Level, Remote) | Austin, TX | environmental consulting | 🎓 | [Apply](https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Austin-TX/Wildlife-Biologist--Entry-Level--Remote-_R2603436) | 2026-12-28 |
 | Woodard & Curran | Environmental Technician 1 | Butte, MT | ocean engineering & technology |  | [Apply](https://jobs.lever.co/woodardcurran/dae3db22-ae44-466b-ad32-fa3d5ca40648) | 2026-12-27 |
 | PACT Belize | Consultancy for the Design of PACT's Protected Areas Conservation Financing Plan | Remote - Belize | conservation & policy |  | [Apply](https://himalayas.app/companies/pact-belize/jobs/consultancy-for-the-design-of-pact-s-protected-areas-conservation-financing-plan) | 2026-12-26 |
 | Woolpert | Hydrographic Data Processing Specialist | Port Orchard, WA; Remote - United States | marine data & GIS | 🎓 | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4540850009) | 2026-12-23 |
@@ -93,22 +98,22 @@ Code is MIT licensed. Job listings belong to their publishers: `data/jobs.json` 
 | National Audubon Society | Seasonal Coastal Bird Technician | Remote (40) | coastal & estuarine ecology | 🎓 ⏳ | [Apply](https://audubon.wd503.myworkdayjobs.com/Audubon/job/Remote-40/Seasonal-Coastal-Bird-Technician_JR1308) | 2026-12-16 |
 | Kinloch Farm | Part Time Ecological Restoration Technician |  | coastal & estuarine ecology |  | [Apply](https://www.conservationjobboard.com/job-listing-part-time-ecological-restoration-technician-the-plains-virginia/4037498764) | 2026-12-15 |
 | SeaWorld Entertainment | Zoological Specialist, Associate (Aquarium) Part-time | SeaWorld San Antonio | education & aquarium | 🎓 | 🔒 | 2026-12-15 |
-| City of Boulder Open Space and Mountain Parks | Water Resources Field Technician |  | environmental consulting |  | [Apply](https://www.conservationjobboard.com/job-listing-water-resources-field-technician-boulder-colorado/4193615549) | 2026-12-15 |
+| City of Boulder Open Space and Mountain Parks | Water Resources Field Technician |  | environmental consulting |  | 🔒 | 2026-12-15 |
+| ICF | Environmental Planner | United States of America | marine data & GIS |  | [Apply](https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Utah-Remote-Office-UT99/Environmental-Planner_R2603614) | 2026-12-14 |
 | Great Basin Institute | Ecological Monitoring Technician (Las Vegas, NV) |  | other |  | [Apply](https://www.conservationjobboard.com/job-listing-ecological-monitoring-technician-las-vegas-nv-las-vegas-nevada/8318526228) | 2026-12-14 |
-| ICF | Environmental Planner | United States of America | environmental consulting | ⏳ | [Apply](https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Tallahassee-FL/Environmental-Planner_R2604093) | 2026-12-14 |
 | National Audubon Society | Seasonal Habitat Technician | Denton, NE | marine biology | ⏳ | [Apply](https://audubon.wd503.myworkdayjobs.com/Audubon/job/Denton-NE/Seasonal-Habitat-Technician_JR1309) | 2026-12-14 |
 | Sierra Pacific Industries | Wildlife Aide - Seasonal |  | other | ⏳ | [Apply](https://www.conservationjobboard.com/job-listing-wildlife-aide---seasonal-anderson-california/6663211324) | 2026-12-14 |
 | Foster Creek Conservation District | Natural Resource Specialist II - Farm Planner |  | aquaculture |  | [Apply](https://www.conservationjobboard.com/job-listing-natural-resource-specialist-ii---farm-planner-waterville-washington/8888888194) | 2026-12-14 |
 | Verdantas | Water Resources Field Technician | United States of America | environmental consulting |  | [Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Mentor-OH/Water-Resources-Field-Technician_R-101391) | 2026-12-14 |
 | O'Connor Center for the Rocky Mountain West - University of Montana | Riparian and Wetland Ecological Monitoring Crew Leads/Botanists/Technicians (Idaho, Montana, or Nevada) |  | coastal & estuarine ecology |  | [Apply](https://www.conservationjobboard.com/job-listing-riparian-and-wetland-ecological-monitoring-crew-leadsbotaniststechnicians-idaho-montana-or-nevada-missoula-montana-carson-city-nevada/2130526378) | 2026-12-14 |
 | Broaden Management Partners | Technical Support Analyst (Geospatial) | Remote - United Kingdom | marine data & GIS |  | 🔒 | 2026-12-12 |
-| Institute for Applied Ecology | Research Ecologist |  | marine biology |  | [Apply](https://www.conservationjobboard.com/job-listing-research-ecologist-santa-fe-new-mexico/2660018346) | 2026-12-11 |
+| Institute for Applied Ecology | Research Ecologist |  | marine biology |  | 🔒 | 2026-12-11 |
 | Pheasants Forever, Inc., and Quail Forever | Conservation Interns |  | conservation & policy |  | [Apply](https://www.conservationjobboard.com/job-listing-conservation-interns-negotiable-minnesota/8617201308) | 2026-12-11 |
 | Sofar Ocean | Account Executive, Americas East | Remote - USA | oceanography |  | [Apply](https://jobs.ashbyhq.com/sofarocean/8f1747f5-06a6-4d38-a77a-5ba709975e91) | 2026-12-11 |
 | Ramboll | Associate Consultant, Impact Assessment/Biodiversity/Ecology | Los Angeles, California, US | environmental consulting | 🎓 | 🔒 | 2026-12-11 |
 | Sofar Ocean | Account Executive, EMEA | Remote - USA | oceanography |  | [Apply](https://jobs.ashbyhq.com/sofarocean/7b07c91b-faa8-47da-bb92-35c8eb50c356) | 2026-12-11 |
-| Eocene Environmental Group | Biologist |  | marine biology |  | [Apply](https://www.conservationjobboard.com/job-listing-biologist-sacramento-california/4106573987) | 2026-12-11 |
-| Wyoming Game & Fish | Wildlife Database Coordinator |  | marine data & GIS |  | [Apply](https://www.conservationjobboard.com/job-listing-wildlife-database-coordinator-laramie-wyoming/8918392480) | 2026-12-11 |
+| Eocene Environmental Group | Biologist |  | marine biology |  | 🔒 | 2026-12-11 |
+| Wyoming Game & Fish | Wildlife Database Coordinator |  | marine data & GIS |  | 🔒 | 2026-12-11 |
 | Woolpert | Hydrographic Survey Specialist - San Rafael, CA | San Rafael, CA | environmental consulting | 🎓 | 🔒 | 2026-12-10 |
 | Aldo Leopold Nature Center | Environmental Educator |  | education & aquarium |  | 🔒 | 2026-12-10 |
 | Saildrone | Automated Ply Cutter Operator - Composites | Alameda, California, United States | ocean engineering & technology |  | [Apply](https://www.saildrone.com/careers/available-jobs?gh_jid=4478702009) | 2026-12-10 |
@@ -165,27 +170,28 @@ Code is MIT licensed. Job listings belong to their publishers: `data/jobs.json` 
 | The Maritime Aquarium | Aquarium Educator (PT) | Norwalk, Connecticut | education & aquarium | ⏳ | [Apply](https://job-boards.greenhouse.io/themaritimeaquarium/jobs/5475493008) | 2026-12-01 |
 | Mercor | GIS Analyst - Fully Remote \| Upto $50/hr Part-time | Remote - Canada, United States | marine data & GIS |  | [Apply](https://himalayas.app/companies/mercor/jobs/gis-analyst-fully-remote-upto-50-hr-part-time) | 2026-12-01 |
 | Pheasants Forever, Inc., and Quail Forever | Wetland Technician |  | coastal & estuarine ecology |  | [Apply](https://www.conservationjobboard.com/job-listing-wetland-technician-negotiable-within-central-il-illinois/2189063056) | 2026-12-01 |
+| ERM | Field Biologist (Field Based) | United States of America | marine biology | ⏳ | [Apply](https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Irvine-California/Desert-Tortoise-Field-Biologist--Field-Based-_R00030299) | 2026-11-30 |
+| Verdantas | Environmental Scientist II | Orlando FL | environmental consulting | 🎓 | [Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Orlando-FL/Environmental-Scientist-II_R-101204) | 2026-11-30 |
 | DataAnnotation | Experimental Biologist | Remote - Australia, Canada, Ireland, United Kingdom, United States | marine data & GIS |  | [Apply](https://himalayas.app/companies/dataannotation/jobs/experimental-biologist) | 2026-11-30 |
+| ERM | Consultant, Environmental Permitting FERC Specialist | United States of America | conservation & policy |  | [Apply](https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Houston-Texas/Consultant--Environmental-Permitting-FERC-Specialist_R00032441-1) | 2026-11-30 |
+| William & Mary (VIMS) | Research Scientist, Blue Crab Surveys and Ecology | Posting Location - VIMS Gloucester | environmental consulting | ⏳ | [Apply](https://williammary.wd12.myworkdayjobs.com/WM/job/Posting-Location---VIMS-Gloucester/Research-Scientist--Blue-Crab-Surveys-and-Ecology_JR102228) | 2026-11-30 |
+| ICF | GIS Specialist (Puerto Rico) | San Juan, PR | marine data & GIS | 🎓 | [Apply](https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/San-Juan-PR/GIS-Specialist--Puerto-Rico-_R2603493) | 2026-11-30 |
 | USA The Nature Conservancy | Conservation Officer (Indigenous Landscapes) | Remote - Australia | conservation & policy | ⏳ | [Apply](https://himalayas.app/companies/usa-the-nature-conservancy/jobs/conservation-officer-indigenous-landscapes) | 2026-11-30 |
+| ERM | Desert Tortoise Field Biologists | United States of America | marine biology | ⏳ | [Apply](https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Elko-Nevada/Desert-Tortoise-Field-Biologists_R00032563) | 2026-11-30 |
 | WHOI | Research Associate II/III | Onsite – Woods Hole, MA | oceanography |  | [Apply](https://whoi.wd5.myworkdayjobs.com/WHOI-External/job/Onsite--Woods-Hole-MA/Research-Associate-II-III_JR100686) | 2026-11-30 |
+| ERM | Environmental Compliance Consultant (Field Based) | Seattle, Washington | environmental consulting | 🎓 ⏳ | [Apply](https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Seattle-Washington/Environmental-Compliance-Consultant--Field-Based-_R00032715-1) | 2026-11-30 |
 | Rise Data Labs | Environmental AI Training Specialist | Remote - Anywhere | marine data & GIS | 🎓 | [Apply](https://himalayas.app/companies/rise-data-labs/jobs/environmental-ai-training-specialist) | 2026-11-30 |
+| Verdantas | Field Technician | United States of America | environmental consulting |  | [Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Easton-MA/Field-Technician_R-101180) | 2026-11-30 |
 | Orano Canada Inc. | technician, environmental | Not Available | other |  | 🔒 | 2026-11-30 |
 |  | Restoration, Invasive Species, and Forestry Technician |  | marine biology |  | [Apply](https://www.conservationjobboard.com/job-listing-restoration-invasive-species-and-forestry-technician-corinth-vermont/1713322448) | 2026-11-30 |
+| ERM | Field Biologist | Irvine, California | marine biology | 🎓 ⏳ | [Apply](https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Irvine-California/Field-Biologist_R00028757) | 2026-11-30 |
 | Wild Arizona | Conservation Field Crew Member |  | conservation & policy |  | [Apply](https://www.conservationjobboard.com/job-listing-conservation-field-crew-member-tucson-arizona/8148493570) | 2026-11-30 |
-| ERM | Field Biologist (Field Based) | United States of America | marine biology | ⏳ | [Apply](https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Irvine-California/Desert-Tortoise-Field-Biologist--Field-Based-_R00030299) | 2026-11-29 |
-| Verdantas | Environmental Scientist II | Orlando FL | environmental consulting | 🎓 | [Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Orlando-FL/Environmental-Scientist-II_R-101204) | 2026-11-29 |
 | University of New Hampshire | Camp Counselor Barry Conservation 4H Camp | Cooperative Extension-Coos County | education & aquarium | ⏳ | [Apply](https://usnh.wd5.myworkdayjobs.com/Careers/job/Cooperative-Extension-Coos-County/Camp-Counselor-Barry-Conservation-4H-Camp_JR10506) | 2026-11-29 |
-| ERM | Consultant, Environmental Permitting FERC Specialist | United States of America | conservation & policy |  | [Apply](https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Houston-Texas/Consultant--Environmental-Permitting-FERC-Specialist_R00032441-1) | 2026-11-29 |
-| William & Mary (VIMS) | Research Scientist, Blue Crab Surveys and Ecology | Posting Location - VIMS Gloucester | environmental consulting | ⏳ | [Apply](https://williammary.wd12.myworkdayjobs.com/WM/job/Posting-Location---VIMS-Gloucester/Research-Scientist--Blue-Crab-Surveys-and-Ecology_JR102228) | 2026-11-29 |
 | University of New Hampshire | Barry Conservation Camp Food Service Coordinator | Cooperative Extension-Coos County | education & aquarium | ⏳ | [Apply](https://usnh.wd5.myworkdayjobs.com/Careers/job/Cooperative-Extension-Coos-County/Barry-Conservation-Camp-Food-Service-Coordinator_JR10507) | 2026-11-29 |
 | National Audubon Society | Conservation Program Technician | Gibbon, NE | conservation & policy | ⏳ | [Apply](https://audubon.wd503.myworkdayjobs.com/Audubon/job/Gibbon-NE/Conservation-Program-Technician_JR1242) | 2026-11-29 |
 | WHOI | Guest Investigator - MC&G |  | oceanography | ⏳ | [Apply](https://whoi.wd5.myworkdayjobs.com/WHOI-External/job/Guest-Investigator---MC-G_JR100030-1) | 2026-11-29 |
 | Invisible Technologies | Environmental Physics Specialist - AI Trainer | Remote - United States | marine data & GIS | ⏳ | 🔒 | 2026-11-29 |
-| ERM | Desert Tortoise Field Biologists | United States of America | marine biology | ⏳ | [Apply](https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Elko-Nevada/Desert-Tortoise-Field-Biologists_R00032563) | 2026-11-29 |
-| ERM | Environmental Compliance Consultant (Field Based) | Seattle, Washington | environmental consulting | 🎓 ⏳ | [Apply](https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Seattle-Washington/Environmental-Compliance-Consultant--Field-Based-_R00032715-1) | 2026-11-29 |
-| Verdantas | Field Technician | United States of America | environmental consulting |  | [Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Easton-MA/Field-Technician_R-101180) | 2026-11-29 |
 | University of New Hampshire | Barry Conservation Camp Health Care Provider | Cooperative Extension-Coos County | education & aquarium | ⏳ | [Apply](https://usnh.wd5.myworkdayjobs.com/Careers/job/Cooperative-Extension-Coos-County/Barry-Conservation-Camp-Health-Care-Provider_JR10515) | 2026-11-29 |
-| ERM | Field Biologist | Irvine, California | marine biology | 🎓 ⏳ | [Apply](https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Irvine-California/Field-Biologist_R00028757) | 2026-11-29 |
 | University of New Hampshire | Shoals Marine Laboratory - Teaching Assistant (high school) | University of New Hampshire – Main Campus | education & aquarium |  | [Apply](https://usnh.wd5.myworkdayjobs.com/Careers/job/University-of-New-Hampshire--Main-Campus/Shoals-Marine-Laboratory---Teaching-Assistant--high-school-_JR7471) | 2026-11-29 |
 | EngiFlex | Freelance of vast - GIS-ontwikkelaar - GIS-systemen (Junior) | Remote - Belgium | marine data & GIS |  | 🔒 | 2026-11-28 |
 | Lifted (an Upwork Company) | Copy of Geospatial Research & Analysis Experts | Remote - United Kingdom | marine data & GIS |  | 🔒 | 2026-11-28 |
@@ -198,7 +204,6 @@ Code is MIT licensed. Job listings belong to their publishers: `data/jobs.json` 
 | Plumas Audubon Society | Wildlife Field Technician |  | environmental consulting |  | 🔒 | 2026-11-26 |
 | The Nature Conservancy | Conservation Analyst | Remote, Chile | conservation & policy |  | 🔒 | 2026-11-26 |
 | Connecticut Forest & Park Association | Connecticut Woodlands Conservation Corps Trail Crew Positions |  | conservation & policy |  | 🔒 | 2026-11-25 |
-| ICF | GIS Specialist (Puerto Rico) | San Juan, PR | marine data & GIS | 🎓 | [Apply](https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/San-Juan-PR/GIS-Specialist--Puerto-Rico-_R2603493) | 2026-11-25 |
 | Mason-Lake Conservation District | Natural Resources Specialist |  | conservation & policy |  | 🔒 | 2026-11-25 |
 | River Conservation Corps | Watershed Outreach and Restoration Coordinator |  | conservation & policy |  | 🔒 | 2026-11-25 |
 | SeaWorld Entertainment | Water Quality Operator |  | education & aquarium |  | [Apply](https://seaworldentertainment.wd1.myworkdayjobs.com/SEA/job/Filtration-Mechanic_JR120419) | 2026-11-25 |
@@ -309,8 +314,6 @@ Code is MIT licensed. Job listings belong to their publishers: `data/jobs.json` 
 | Colorado Alliance for Environmental Education | eeCorps Environmental Educator - Bird Conservancy of the Rockies |  | education & aquarium |  | 🔒 | 2026-10-26 |
 | Colorado Alliance for Environmental Education | eeCorps NCA Environmental Educator - Colorado Canyons Association |  | education & aquarium |  | 🔒 | 2026-10-26 |
 | Milsoft Utility Solutions | Geographic Information Systems (GIS) Trainer | Remote - United States | marine data & GIS |  | 🔒 | 2026-10-25 |
-| A.I.S. Inc. | Fisheries Disaster Program Analyst | Remote - United States | fisheries | ⏳ | 🔒 | 2026-10-24 |
-| Forsite | GIS Analyst | Remote - Canada | marine data & GIS | 🎓 | 🔒 | 2026-10-24 |
 | Point No Point Treaty Council | Wildlife Biologist |  | marine biology |  | 🔒 | 2026-10-23 |
 | Tualatin Soil and Water Conservation District | Invasive Species Technician 1 |  | marine biology |  | 🔒 | 2026-10-23 |
 | Virginia Forestry and Wildlife Group | Natural Resource Management Technician |  | other |  | 🔒 | 2026-10-22 |
@@ -326,34 +329,26 @@ Code is MIT licensed. Job listings belong to their publishers: `data/jobs.json` 
 | William & Mary (VIMS) | FL Black Rail Field Technician | Posting Location - William & Mary | environmental consulting | ⏳ | 🔒 | 2026-10-17 |
 | Huron Pines | Restoration Field Specialist |  | coastal & estuarine ecology |  | 🔒 | 2026-10-16 |
 | Southeastern Grasslands Institute at Austin Peay State University | Field Technician |  | environmental consulting |  | 🔒 | 2026-10-16 |
-| The Nature Conservancy | Coastal Fire Practitioner and Land Steward | Perdido, Alabama | coastal & estuarine ecology | ⏳ | 🔒 | 2026-10-16 |
 | ICF | Environmental Construction Coordinator | Olympia, WA | environmental consulting | 🎓 ⏳ | 🔒 | 2026-10-16 |
 | Yakima Basin Fish and Wildlife Recovery Board | Recovery Coordinator |  | fisheries |  | 🔒 | 2026-10-15 |
 | James River Association | James River Association - Upper James Environmental Educator |  | education & aquarium |  | 🔒 | 2026-10-15 |
-| USA The Nature Conservancy | Especialista Gestão Projetos I - Global Conservation Strategy Analyst | Remote - Brazil | conservation & policy |  | 🔒 | 2026-10-15 |
 | Midwest Wetland Improvements | Project Based Wetland Scientist |  | coastal & estuarine ecology |  | 🔒 | 2026-10-15 |
 | Texas Conservation Corps of American YouthWorks | Conservation and Disaster Response Crew Members and Leaders \| Austin, TX |  | conservation & policy |  | 🔒 | 2026-10-14 |
 | Hanford Mission Integration Solutions | Environmental Scientist (41579) |  | environmental consulting |  | 🔒 | 2026-10-14 |
-| Bird Conservancy of the Rockies | Wildlife Habitat Biologist - Montana |  | marine biology |  | 🔒 | 2026-10-14 |
-| Texas State University | Graduate Assistantship (PhD/MS) in Spatial Hydrology or Riverscape Assessment |  | environmental consulting |  | 🔒 | 2026-10-14 |
 | Archipelagos Institute of Marine Conservation | Admissions Officer |  | conservation & policy |  | 🔒 | 2026-10-14 |
-| Confederated Tribes of Warm Springs | Fisheries Technician |  | fisheries |  | 🔒 | 2026-10-14 |
 | The Nature Conservancy | Aquaculture Associate | St. Croix, USVI | coastal & estuarine ecology |  | 🔒 | 2026-10-14 |
 | ICF | Environmental Health Scientist (Atlanta Client Site) | Atlanta, GA | environmental consulting | 🎓 🇺🇸 | 🔒 | 2026-10-13 |
 | Washington Department of Fish and Wildlife | Otolith Laboratory Biologist - Fish and Wildlife Biologist 3 - Permanent - 2026-08568 |  | marine biology |  | 🔒 | 2026-10-13 |
 | Texas Parks and Wildlife Department | Natural Resources Specialist I - II - III (WMA Biologist) |  | marine biology |  | 🔒 | 2026-10-12 |
-| Pike County Conservation District | Watershed Specialist |  | conservation & policy |  | 🔒 | 2026-10-09 |
 | The Maritime Aquarium | Part Time Aquarist - Reptiles, Birds, and Program Animals | Norwalk, Connecticut | education & aquarium | 🎓 ⏳ | 🔒 | 2026-10-08 |
 | Pheasants Forever, Inc., and Quail Forever | Farm Bill Wildlife Biologist I, II, or III |  | marine biology |  | 🔒 | 2026-10-07 |
 | Minnesota Department of Natural Resources, Division of Forestry | Natural Resources Forestry Specialist |  | other |  | 🔒 | 2026-10-06 |
 | Teton Raptor Center | AmeriCorps Conservation Educator at Teton Raptor Center |  | conservation & policy |  | 🔒 | 2026-10-05 |
 | The Nature Conservancy | SC Coast Burn Crew Member | North Charleston, South Carolina | coastal & estuarine ecology |  | 🔒 | 2026-10-05 |
-| Stantec | On-call Biologist | Remote - United States | environmental consulting |  | 🔒 | 2026-10-03 |
 | William & Mary (VIMS) | Environmental Review & Advisory Specialist | Posting Location - VIMS Gloucester | conservation & policy | 🎓 | 🔒 | 2026-10-02 |
 | County of Sonoma | Water Agency Environmental Specialist |  | other |  | 🔒 | 2026-10-02 |
 | American Farmland Trust | Illinois Agricultural and Conservation Technical Specialist |  | conservation & policy |  | 🔒 | 2026-10-01 |
 | Point Blue Conservation Science | Western Snowy Plover Conservation Technician |  | conservation & policy |  | 🔒 | 2026-10-01 |
-| Lower Colorado River Authority (LCRA) | Land and Wildlife Field Technician I (Entry Level) LCRA |  | environmental consulting |  | 🔒 | 2026-09-30 |
 | PROtect, LLC | Environmental Consultant I | Remote - United States | environmental consulting | ⏳ | 🔒 | 2026-09-27 |
 | Woodard & Curran | Environmental Remediation Technician | Middletown, CT | ocean engineering & technology | ⏳ | [Apply](https://jobs.lever.co/woodardcurran/aebb1b3c-09fc-4447-8d71-521fccdcf8d9) | 2026-09-24 |
 | Bedrock Ocean | Hydrographer/Geophysicist | Remote | marine data & GIS |  | 🔒 | 2026-09-13 |
